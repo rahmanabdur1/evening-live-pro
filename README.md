@@ -1,4 +1,4 @@
-# 📺 Evening Live Pro — Backend API
+#  Evening Live Pro — Backend API
 
 > Scalable real-time live streaming platform backend. Built for 100K+ concurrent users.
 
@@ -89,7 +89,7 @@ HLS Player (Video.js / HLS.js)
 
 ---
 
-## 🔌 API Routes
+## API Routes
 
 | Method | Path | Auth | Description |
 |---|---|---|---|
@@ -119,7 +119,7 @@ HLS Player (Video.js / HLS.js)
 
 ---
 
-## 🔌 WebSocket Events
+##  WebSocket Events
 
 Connect: `ws://host` with `{ auth: { token: "<accessToken>" } }`
 
@@ -148,7 +148,7 @@ Connect: `ws://host` with `{ auth: { token: "<accessToken>" } }`
 
 ---
 
-## 🔐 Roles
+##  Roles
 
 | Role | Capabilities |
 |---|---|
